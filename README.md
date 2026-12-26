@@ -10,10 +10,10 @@ I build web products across the stack and the shared libraries that make them fa
 
 Most of my work is in private company repositories, so here is a short summary:
 
-- **Python backend library** (FastAPI, SQLAlchemy, Pydantic): I set it up and led development of its core, including dependency injection, a generic async repository and CRUD route generation.
-- **Angular toolkit**, used by five applications: I'm the top contributor and wrote most of its typed data layer, with signal-based state, optimistic updates and page caching. I also implemented its OpenID Connect sign-in service.
-- **B2B ordering app** (Angular PWA, Arabic and English): I developed much of the customer app, including most of its wallet and payment flow.
-
+- **Python backend library** (FastAPI, SQLAlchemy, Pydantic): I set it up and developed core parts of it, including dependency injection, a generic async repository and CRUD route generation.
+- **Angular toolkit**, used by five applications: I co-developed it, including its typed data layer with signal-based state, optimistic updates and page caching. I also implemented its OpenID Connect sign-in service.
+- **B2B ordering app** (Angular PWA, Arabic and English): I developed features for the customer app, including cart, checkout, wallet and payments.
+  
 ## Public projects
 
 | Project | What it is | Built with |
